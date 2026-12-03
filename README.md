@@ -1,9 +1,10 @@
-# Dabba Express: Online Food Ordering System
+# Dabba Express – Online Food Ordering System
 
-A canteen and tiffin ordering web app built as a Semester 6 college project. Customers browse the menu, order with a prepaid wallet or cash on delivery, track and cancel orders, and raise support tickets. Admins manage the menu, users, wallet balances, orders and tickets.
+A canteen and tiffin ordering web app built as a Semester 6 (TY) college project in 2019. Customers browse the menu, order with a prepaid wallet or cash on delivery, track and cancel orders, and raise support tickets. Admins manage the menu, users, wallet balances, orders and tickets.
 
-**Live demo:** _add your link here_
-**Demo customer login:** `demo` / `demo123`
+**Live demo:** https://dabba-express.free.nf/
+
+**Demo customer login:** `demo` / `demo123` (or register a new account)
 
 ## Tech stack
 
