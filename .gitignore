@@ -1,0 +1,4 @@
+*.zip
+onlinefood/includes/config.php
+.DS_Store
+Thumbs.db
